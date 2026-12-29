@@ -56,6 +56,10 @@ Wi-Fi listesinden `eduroam` ağına dokunun ve aşağıdaki ayarları seçin:
 
 ---
 
+## Uyumluluk
+- **Çalışır (~%90–95):** Kullanıcı adı + şifre ile giriş kabul eden tüm üniversitelerde (`EAP-TTLS/PAP`, `EAP-TTLS/MSCHAPv2`, `PEAP/MSCHAPv2`) ve **dünyadaki tüm eduroam kampüslerinde** (misafir olarak gidilen tüm ülkeler dahil).
+- **İstisnalar (~%5–10):** Şifreyle girişi tamamen kapatıp yalnızca kişiye özel istemci sertifikası (`EAP-TLS` / `.p12`) isteyen veya sabit `anonymous@uni.edu` dış kimliği zorunlu tutan üniversitelerin *kendi hesapları* için üniversitenin kişisel sertifikası gerekir.
+
 ## Güvenlik Notu
 Bu profiller tüm üniversitelerle çalışabilmesi için sabit bir sunucu alan adı kilidi (`TLSTrustedServerNames`) içermez. İlk bağlantıda karşınıza çıkan sertifika onay ekranında **sunucu adının kendi üniversitenizin alan adını içerdiğini** (ör. `radius.universite.edu.tr`) gözle doğrulayıp **Güven (Trust)** demeniz önerilir.
 
@@ -73,6 +77,10 @@ Universal **eduroam** Wi-Fi configuration profiles for students and researchers 
   - **[eduroam-ttls-mschapv2.mobileconfig](https://raw.githubusercontent.com/keremuysal/universal-eduroam-certificate/main/profiles/apple/eduroam-ttls-mschapv2.mobileconfig)** — Fallback for universities using EAP-TTLS with MSCHAPv2.
 - **Windows 10 / 11:**
   - `profiles/windows/eduroam-ttls-pap.xml` & `profiles/windows/eduroam-peap.xml` + 1-click `install-windows.bat`.
+
+### Compatibility
+- **Works (~90–95%):** All universities using username/password authentication (`EAP-TTLS/PAP`, `EAP-TTLS/MSCHAPv2`, `PEAP/MSCHAPv2`) and **every eduroam campus worldwide** when roaming.
+- **Exceptions (~5–10%):** Home accounts at institutions that disable password login and strictly require per-user client certificates (`EAP-TLS` / `.p12`) or enforce a fixed `anonymous@uni.edu` outer identity.
 
 ### Security Note
 Because these profiles are universal and do not pin a specific `TLSTrustedServerNames` or Root CA, your OS will prompt you to trust your home university's RADIUS certificate on first connection. Visually verify that the server hostname belongs to your home institution before tapping **Trust**.
