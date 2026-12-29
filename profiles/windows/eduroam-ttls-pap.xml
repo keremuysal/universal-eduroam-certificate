@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<WLANProfile xmlns="http://www.microsoft.com/networking/WLAN/profile/v1">
+	<name>eduroam</name>
+	<SSIDConfig>
+		<SSID>
+			<name>eduroam</name>
+		</SSID>
+	</SSIDConfig>
+	<connectionType>ESS</connectionType>
+	<connectionMode>auto</connectionMode>
+	<MSM>
+		<security>
+			<authEncryption>
+				<authentication>WPA2</authentication>
+				<encryption>AES</encryption>
+				<useOneX>true</useOneX>
+			</authEncryption>
+			<OneX xmlns="http://www.microsoft.com/networking/OneX/v1">
+				<authMode>user</authMode>
+				<EAPConfig>
+					<EapHostConfig xmlns="http://www.microsoft.com/provisioning/EapHostConfig">
+						<EapMethod>
+							<Type xmlns="http://www.microsoft.com/provisioning/EapCommon">21</Type>
+							<AuthorId xmlns="http://www.microsoft.com/provisioning/EapCommon">311</AuthorId>
+						</EapMethod>
+						<Config xmlns="http://www.microsoft.com/provisioning/EapHostConfig">
+							<EapTtls xmlns="http://www.microsoft.com/provisioning/EapTtlsConnectionPropertiesV1">
+								<ServerValidation>
+									<DisablePrompt>false</DisablePrompt>
+								</ServerValidation>
+								<Phase2Authentication>
+									<PAPAuthentication/>
+								</Phase2Authentication>
+								<Phase1Identity>
+									<IdentityPrivacy>false</IdentityPrivacy>
+								</Phase1Identity>
+							</EapTtls>
+						</Config>
+					</EapHostConfig>
+				</EAPConfig>
+			</OneX>
+		</security>
+	</MSM>
+</WLANProfile>
