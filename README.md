@@ -1,8 +1,10 @@
-# eduroam-universal
+# universal-eduroam-certificate
+
+**Evrensel eduroam Sertifikası / Profili** — **Universal eduroam Certificate / Wi-Fi Profile**
 
 > **Türkçe** | [English](#english)
 
-Üniversitenizin yayınladığı `eduroam` profili/sertifikası bozuksa, süresi dolduysa ya da farklı üniversite kampüslerinde kendi kurumsal e-posta adresinizle bağlanamıyorsanız kullanabileceğiniz **evrensel eduroam bağlantı profilleri**.
+Üniversitenizin yayınladığı `eduroam` sertifikası/profili çalışmıyorsa, süresi dolduysa ya da farklı üniversite kampüslerinde kendi kurumsal e-posta adresinizle bağlanamıyorsanız kullanabileceğiniz **evrensel eduroam sertifikası (bağlantı profili)**.
 
 ---
 
@@ -27,8 +29,8 @@ Bu repodaki evrensel Apple profili:
    - **iOS:** *Ayarlar > Genel > VPN ve Aygıt Yönetimi*
    - **macOS:** *Sistem Ayarları > Gizlilik ve Güvenlik > Profiller*
 2. **Safari** ile doğrudan indirin:
-   - 👉 **[eduroam-universal.mobileconfig (Ana Profil — Önerilen)](https://raw.githubusercontent.com/keremuysal/eduroam-universal/main/profiles/apple/eduroam-universal.mobileconfig)**
-   - *(Üniversiteniz TTLS içinde PAP yerine MSCHAPv2 kullanıyorsa: [eduroam-ttls-mschapv2.mobileconfig](https://raw.githubusercontent.com/keremuysal/eduroam-universal/main/profiles/apple/eduroam-ttls-mschapv2.mobileconfig))*
+   - 👉 **[eduroam-universal.mobileconfig (Ana Profil — Önerilen)](https://raw.githubusercontent.com/keremuysal/universal-eduroam-certificate/main/profiles/apple/eduroam-universal.mobileconfig)**
+   - *(Üniversiteniz TTLS içinde PAP yerine MSCHAPv2 kullanıyorsa: [eduroam-ttls-mschapv2.mobileconfig](https://raw.githubusercontent.com/keremuysal/universal-eduroam-certificate/main/profiles/apple/eduroam-ttls-mschapv2.mobileconfig))*
 3. *Ayarlar > Profil İndirildi* bölümünden **Yükle** deyin.
 4. Wi-Fi listesinden `eduroam` ağına dokunun, kendi üniversite e-postanızı ve şifrenizi girin. İlk bağlantıda çıkan sertifika ekranında **Güven (Trust)** deyin.
 
@@ -67,8 +69,8 @@ Universal **eduroam** Wi-Fi configuration profiles for students and researchers 
 
 ### What's Inside
 - **Apple (iOS / iPadOS / macOS):**
-  - **[eduroam-universal.mobileconfig](https://raw.githubusercontent.com/keremuysal/eduroam-universal/main/profiles/apple/eduroam-universal.mobileconfig)** — Supports both **EAP-TTLS (PAP)** and **PEAP (MSCHAPv2)** over **TLS 1.0–1.3** with no domain/realm lock.
-  - **[eduroam-ttls-mschapv2.mobileconfig](https://raw.githubusercontent.com/keremuysal/eduroam-universal/main/profiles/apple/eduroam-ttls-mschapv2.mobileconfig)** — Fallback for universities using EAP-TTLS with MSCHAPv2.
+  - **[eduroam-universal.mobileconfig](https://raw.githubusercontent.com/keremuysal/universal-eduroam-certificate/main/profiles/apple/eduroam-universal.mobileconfig)** — Supports both **EAP-TTLS (PAP)** and **PEAP (MSCHAPv2)** over **TLS 1.0–1.3** with no domain/realm lock.
+  - **[eduroam-ttls-mschapv2.mobileconfig](https://raw.githubusercontent.com/keremuysal/universal-eduroam-certificate/main/profiles/apple/eduroam-ttls-mschapv2.mobileconfig)** — Fallback for universities using EAP-TTLS with MSCHAPv2.
 - **Windows 10 / 11:**
   - `profiles/windows/eduroam-ttls-pap.xml` & `profiles/windows/eduroam-peap.xml` + 1-click `install-windows.bat`.
 
